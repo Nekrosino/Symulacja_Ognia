@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 092e201c41f747341858d2e3ddd4da9a, type: 3}
+  m_Name: ClearingBiome
+  m_EditorClassIdentifier: FireSimulation::FireSimulation.Generation.BiomeSettings
+  BiomeName: Clearing
+  DefaultFuel: 60
+  DefaultMoisture: 0.05
+  DefaultHeight: 0
+  AmbientTemperature: 293
+  DebugColor:
+    serializedVersion: 2
+    rgba: 4278190080
+  FuelModel:
+    Name: Default
+    OvendryFuelLoad: 0.166
+    FuelBedDepth: 0.305
+    SurfaceAreaToVolume: 11481.5
+    HeatContent: 18608
+    ExtinctionMoisture: 0.12
+    TotalMineralContent: 0.0555
+    EffectiveMineralContent: 0.01
+    ParticleDensity: 513
